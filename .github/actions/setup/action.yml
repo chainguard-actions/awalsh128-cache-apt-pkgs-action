@@ -20,8 +20,7 @@ runs:
       env:
         build_artifacts_name: "build-dist-${{ github.sha }}"
       run: |
-        safe=$(printf '%s' "$build_artifacts_name" | tr -d '\n\r')
-        echo "build-artifacts-name=$safe" >> "$GITHUB_ENV"
+        echo "build-artifacts-name=${{ env.build_artifacts_name }}" >> $GITHUB_ENV
 
     - name: Try Download Build Artifacts
       id: try-download-artifact
