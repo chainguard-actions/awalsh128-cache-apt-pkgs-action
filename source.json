@@ -1,6 +1,16 @@
 {
   "owner": "awalsh128",
   "repo": "cache-apt-pkgs-action",
-  "version": "",
-  "url": "https://github.com/awalsh128/cache-apt-pkgs-action"
+  "version": "v2.1.0",
+  "commit_sha": "e2386ded6683564b40299d8b8e2ecd74275cd899",
+  "url": "https://github.com/awalsh128/cache-apt-pkgs-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/awalsh128/cache-apt-pkgs-action/v2.1.0/sha256-424750a96f6c501c8a40d4781f2056653339fbdee91fff30c648be8ddf6ce280.tar.gz",
+    "sha256": "424750a96f6c501c8a40d4781f2056653339fbdee91fff30c648be8ddf6ce280",
+    "size_bytes": 3522091
+  }
 }
