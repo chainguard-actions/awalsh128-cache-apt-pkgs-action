@@ -24,6 +24,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.1.0 | [`v2.1.0`](https://github.com/chainguard-actions/awalsh128-cache-apt-pkgs-action/tree/v2.1.0) | [`e2386de`](https://github.com/awalsh128/cache-apt-pkgs-action/commit/e2386ded6683564b40299d8b8e2ecd74275cd899) | [`HARDENING.md`](https://github.com/chainguard-actions/awalsh128-cache-apt-pkgs-action/blob/v2.1.0/HARDENING.md) |
 | v2.1.0-rc.3 | [`v2.1.0-rc.3`](https://github.com/chainguard-actions/awalsh128-cache-apt-pkgs-action/tree/v2.1.0-rc.3) | [`11bc4f1`](https://github.com/awalsh128/cache-apt-pkgs-action/commit/11bc4f1e091156783b48331e5191a81650b1ba1e) | [`HARDENING.md`](https://github.com/chainguard-actions/awalsh128-cache-apt-pkgs-action/blob/v2.1.0-rc.3/HARDENING.md) |
 | v2.1.1-rc.1 | [`v2.1.1-rc.1`](https://github.com/chainguard-actions/awalsh128-cache-apt-pkgs-action/tree/v2.1.1-rc.1) | [`d4c9c53`](https://github.com/awalsh128/cache-apt-pkgs-action/commit/d4c9c5331003ddc2675cc7ed94a911cbd540e2bc) | [`HARDENING.md`](https://github.com/chainguard-actions/awalsh128-cache-apt-pkgs-action/blob/v2.1.1-rc.1/HARDENING.md) |
+| v2.1.1-rc.3 | [`v2.1.1-rc.3`](https://github.com/chainguard-actions/awalsh128-cache-apt-pkgs-action/tree/v2.1.1-rc.3) | [`83e4492`](https://github.com/awalsh128/cache-apt-pkgs-action/commit/83e4492ff8fc0fedec7c34382b2fedf80f988a71) | [`HARDENING.md`](https://github.com/chainguard-actions/awalsh128-cache-apt-pkgs-action/blob/v2.1.1-rc.3/HARDENING.md) |
 
 ## Privacy
 
